@@ -1,0 +1,1082 @@
+
+/* =========================================
+   YUKI'S WORLD ♡
+   Dreamy Pinterest / Pastel Y2K aesthetic
+========================================= */
+
+:root {
+    --mint: #c9eee5;
+    --mint-light: #effbf7;
+    --mint-dark: #a5dcd0;
+    --teal: #559b90;
+    --teal-dark: #39796f;
+    --pink: #f8dce9;
+    --pink-dark: #c77fa1;
+    --cream: #fffaf3;
+    --white: #ffffff;
+    --text: #547a74;
+    --shadow: 0 12px 35px rgba(69,133,121,.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    color: var(--text);
+    background-color: var(--mint);
+    background-image: radial-gradient(
+        circle,
+        rgba(255,255,255,.95) 7px,
+        transparent 7.5px
+    );
+    background-size: 65px 65px;
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+}
+
+/* HEADER */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    min-height: 76px;
+    padding: 15px 7%;
+    background: rgba(255,255,255,.88);
+    backdrop-filter: blur(16px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(69,133,121,.08);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--teal-dark);
+}
+
+.logo span {
+    color: var(--pink-dark);
+}
+
+.header nav {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+}
+
+.header nav a {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--teal-dark);
+    transition: .25s;
+}
+
+.header nav a:hover {
+    color: var(--pink-dark);
+    transform: translateY(-2px);
+}
+
+.menu-button {
+    display: none;
+    border: 0;
+    background: var(--pink);
+    color: var(--teal-dark);
+    border-radius: 12px;
+    padding: 9px 13px;
+    font-size: 21px;
+    cursor: pointer;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 100px 8%;
+    text-align: center;
+    scroll-margin-top: 75px;
+}
+
+.eyebrow,
+.section-label {
+    color: var(--pink-dark);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 17px;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 52px);
+    color: var(--teal-dark);
+    margin-bottom: 45px;
+}
+
+.center-text {
+    margin: -25px auto 35px;
+    line-height: 1.8;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    padding: 110px 20px 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,.75),
+        rgba(248,220,233,.55),
+        rgba(201,238,229,.8)
+    );
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(90px, 15vw, 155px);
+    line-height: 1.1;
+    color: var(--teal-dark);
+    text-shadow: 4px 5px 0 rgba(255,255,255,.7);
+}
+
+.hero h1 span {
+    color: var(--pink-dark);
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(20px, 3vw, 29px);
+    margin: 15px 0;
+    color: var(--teal-dark);
+}
+
+.hero-text {
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    padding: 15px 30px;
+    border-radius: 50px;
+    background: var(--pink);
+    color: var(--teal-dark);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border: 2px solid white;
+    box-shadow: var(--shadow);
+    transition: .3s;
+}
+
+.main-button:hover {
+    transform: translateY(-5px);
+    background: white;
+    color: var(--pink-dark);
+}
+
+.hero-bottom {
+    margin-top: 55px;
+    font-size: 13px;
+    color: var(--pink-dark);
+    letter-spacing: 3px;
+}
+
+.hero-sticker {
+    position: absolute;
+    color: var(--pink-dark);
+    font-size: 45px;
+    opacity: .75;
+}
+
+.sticker-one {
+    top: 18%;
+    left: 13%;
+}
+
+.sticker-two {
+    right: 15%;
+    top: 25%;
+}
+
+.sticker-three {
+    bottom: 15%;
+    right: 20%;
+}
+
+/* YUKI PROFILE */
+
+.yuki-profile {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    text-align: left;
+}
+
+.yuki-art {
+    min-height: 480px;
+    border-radius: 35px;
+    background: linear-gradient(145deg, #d5f4eb, #f8dce9);
+    border: 9px solid white;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.heart-art {
+    font-size: 150px;
+    color: white;
+    text-shadow: 0 8px 25px rgba(199,127,161,.2);
+}
+
+.yuki-art h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    color: var(--teal-dark);
+}
+
+.yuki-art > p {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-top: 8px;
+}
+
+.art-decoration {
+    position: absolute;
+    color: white;
+    font-size: 38px;
+}
+
+.art-one {
+    top: 35px;
+    left: 40px;
+}
+
+.art-two {
+    top: 65px;
+    right: 45px;
+}
+
+.art-three {
+    bottom: 100px;
+    left: 50px;
+}
+
+.art-ribbon {
+    margin-top: 25px;
+    padding: 12px 20px;
+    background: rgba(255,255,255,.7);
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.yuki-info {
+    min-width: 0;
+}
+
+.little-heading {
+    color: var(--pink-dark);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.yuki-name {
+    font-family: 'Playfair Display', serif;
+    color: var(--teal-dark);
+    font-size: 48px;
+    margin: 8px 0 15px;
+}
+
+.yuki-name span {
+    color: var(--pink-dark);
+}
+
+.description {
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 22px 0;
+}
+
+.tags span {
+    background: var(--pink);
+    color: var(--teal-dark);
+    padding: 9px 13px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.details-box {
+    padding: 22px;
+    border-radius: 22px;
+    background: rgba(255,255,255,.75);
+    box-shadow: var(--shadow);
+}
+
+.details-box h4 {
+    font-size: 12px;
+    color: var(--pink-dark);
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.detail {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 9px 0;
+    border-bottom: 1px dashed #d5eae3;
+    font-size: 12px;
+}
+
+.detail:last-child {
+    border-bottom: none;
+}
+
+.detail strong {
+    color: var(--teal-dark);
+    text-align: right;
+}
+
+.quote {
+    margin-top: 22px;
+    padding: 20px;
+    border-left: 4px solid var(--pink-dark);
+    background: rgba(255,255,255,.5);
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+.quote span {
+    display: block;
+    color: var(--pink-dark);
+    font-family: 'Quicksand', sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    margin-top: 8px;
+}
+
+/* INTERESTS */
+
+.interest-grid,
+.favorite-grid {
+    max-width: 1050px;
+    margin: 60px auto 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.interest-card,
+.favorite-card {
+    padding: 30px 18px;
+    background: rgba(255,255,255,.85);
+    border: 3px solid white;
+    border-radius: 25px;
+    box-shadow: var(--shadow);
+    transition: .3s;
+}
+
+.interest-card:hover,
+.favorite-card:hover {
+    transform: translateY(-7px);
+}
+
+.interest-card > span,
+.favorite-card > span {
+    font-size: 35px;
+}
+
+.interest-card h3,
+.favorite-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--teal-dark);
+    font-size: 21px;
+    margin: 12px 0 8px;
+}
+
+.interest-card p,
+.favorite-card p {
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* GROUP CARD */
+
+.group-card,
+.soyeon-card {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    text-align: left;
+    padding: 25px;
+    background: rgba(255,255,255,.85);
+    border: 5px solid white;
+    border-radius: 32px;
+    box-shadow: var(--shadow);
+}
+
+.group-photo,
+.soyeon-photo {
+    height: 390px;
+    overflow: hidden;
+    border-radius: 23px;
+}
+
+.group-photo img,
+.soyeon-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.group-photo:hover img,
+.soyeon-photo:hover img {
+    transform: scale(1.04);
+}
+
+.group-info h3,
+.soyeon-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    color: var(--teal-dark);
+    margin: 10px 0 15px;
+}
+
+.group-info p,
+.soyeon-info > p {
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.pink-note {
+    display: inline-block;
+    color: var(--pink-dark);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+/* MEMBERS */
+
+.member-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.member-card {
+    padding: 13px 13px 20px;
+    background: white;
+    border-radius: 25px;
+    border: 3px solid white;
+    box-shadow: var(--shadow);
+    transition: .3s;
+}
+
+.member-card:hover {
+    transform: translateY(-7px);
+}
+
+.member-photo {
+    height: 220px;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.member-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.member-card h3 {
+    color: var(--teal-dark);
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin-top: 15px;
+}
+
+.member-card p {
+    font-size: 11px;
+    margin-top: 6px;
+}
+
+.favorite-tag {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 7px 10px;
+    background: var(--pink);
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 800;
+    color: var(--pink-dark);
+}
+
+/* SOYEON */
+
+.soyeon-stars {
+    color: var(--pink-dark);
+    letter-spacing: 5px;
+    margin: 15px 0;
+    font-size: 20px;
+}
+
+.soyeon-role {
+    color: var(--pink-dark);
+    font-weight: 800;
+}
+
+.soyeon-facts {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.soyeon-facts div {
+    flex: 1;
+    padding: 15px 8px;
+    border-radius: 17px;
+    background: var(--mint-light);
+    text-align: center;
+}
+
+.soyeon-facts strong,
+.soyeon-facts span {
+    display: block;
+}
+
+.soyeon-facts strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    color: var(--pink-dark);
+}
+
+.soyeon-facts span {
+    font-size: 10px;
+    margin-top: 5px;
+    font-weight: 800;
+}
+
+/* GRATEFUL PEOPLE */
+
+.grateful-section {
+    background: rgba(255,255,255,.35);
+}
+
+.grateful-intro {
+    max-width: 600px;
+    margin: -25px auto 40px;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.grateful-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.grateful-card {
+    position: relative;
+    background: white;
+    padding: 35px 25px;
+    border: 4px solid white;
+    border-radius: 28px;
+    box-shadow: var(--shadow);
+    text-align: left;
+    transition: .3s;
+    overflow: hidden;
+}
+
+.grateful-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--pink);
+}
+
+.grateful-heart {
+    position: absolute;
+    top: 18px;
+    right: 22px;
+    font-size: 32px;
+    color: var(--pink-dark);
+}
+
+.grateful-number {
+    color: #b5dcd2;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.grateful-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: var(--teal-dark);
+    margin: 12px 0 20px;
+}
+
+.grateful-card p {
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.grateful-card > span {
+    display: block;
+    color: var(--pink-dark);
+    font-size: 10px;
+    font-weight: 800;
+    margin-top: 18px;
+    letter-spacing: 1px;
+}
+
+.grateful-footer {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 20px;
+    margin-top: 50px;
+    line-height: 1.8;
+}
+
+.grateful-footer span {
+    display: block;
+    color: var(--pink-dark);
+    font-family: 'Quicksand', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* PINTEREST MOODBOARD */
+
+.moodboard-section {
+    background: rgba(255,255,255,.28);
+}
+
+.moodboard-intro {
+    max-width: 550px;
+    margin: -25px auto 45px;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.moodboard-grid {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: 190px;
+    grid-auto-flow: dense;
+    gap: 18px;
+}
+
+.mood-card {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    border: 5px solid white;
+    border-radius: 25px;
+    background: white;
+    box-shadow: var(--shadow);
+    isolation: isolate;
+    transition: transform .35s ease;
+}
+
+.mood-card:hover {
+    transform: translateY(-6px) rotate(-1deg);
+}
+
+.mood-card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s ease;
+}
+
+.mood-card:hover img {
+    transform: scale(1.08);
+}
+
+.mood-card::after {
+    content: "";
+    position: absolute;
+    inset: 35% 0 0;
+    background: linear-gradient(transparent, rgba(35,55,50,.5));
+    z-index: 1;
+    pointer-events: none;
+}
+
+.mood-card span {
+    position: absolute;
+    z-index: 2;
+    bottom: 17px;
+    left: 17px;
+    color: white;
+    font-size: 12px;
+    font-weight: 800;
+    text-shadow: 0 2px 8px rgba(0,0,0,.35);
+    letter-spacing: 1px;
+}
+
+.mood-tall {
+    grid-row: span 2;
+}
+
+.mood-wide {
+    grid-column: span 2;
+}
+
+.moodboard-footer {
+    margin-top: 35px;
+    color: var(--pink-dark);
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 19px;
+}
+
+/* MUSIC */
+
+.music-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.music-card {
+    padding: 20px;
+    background: rgba(255,255,255,.9);
+    border: 3px solid white;
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+    text-align: left;
+    transition: .3s;
+}
+
+.music-card:hover {
+    transform: translateY(-5px);
+}
+
+.music-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--teal-dark);
+    font-size: 19px;
+}
+
+.music-card p {
+    font-size: 12px;
+    color: var(--pink-dark);
+    font-weight: 700;
+    margin: 7px 0 15px;
+}
+
+.music-card iframe {
+    display: block;
+    width: 100%;
+    height: 152px;
+    border: none;
+    border-radius: 13px;
+}
+
+/* GALLERY */
+
+.gallery-grid {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.gallery-placeholder {
+    min-height: 220px;
+    border: 5px solid white;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #f8dce9, #d7f4ec);
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    color: white;
+    transition: .3s;
+}
+
+.gallery-placeholder:hover {
+    transform: rotate(-2deg) scale(1.03);
+}
+
+.gallery-placeholder span {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-top: 12px;
+    color: var(--teal-dark);
+}
+
+/* FOOTER */
+
+footer {
+    padding: 40px 20px;
+    background: rgba(255,255,255,.85);
+    text-align: center;
+    color: var(--teal-dark);
+}
+
+footer p {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+footer span {
+    color: var(--pink-dark);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+    .header {
+        padding: 15px 4%;
+    }
+
+    .header nav {
+        gap: 11px;
+    }
+
+    .header nav a {
+        font-size: 10px;
+    }
+
+    .member-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .interest-grid,
+    .favorite-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .header {
+        min-height: 68px;
+        padding: 12px 6%;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .header nav {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        background: rgba(255,255,255,.97);
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        box-shadow: 0 12px 20px rgba(69,133,121,.1);
+    }
+
+    .header nav.active {
+        display: flex;
+    }
+
+    .header nav a {
+        font-size: 13px;
+    }
+
+    .section {
+        padding: 75px 6%;
+    }
+
+    .yuki-profile,
+    .group-card,
+    .soyeon-card {
+        grid-template-columns: 1fr;
+    }
+
+    .yuki-art {
+        min-height: 350px;
+    }
+
+    .group-photo,
+    .soyeon-photo {
+        height: 320px;
+    }
+
+    .grateful-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .member-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .member-photo {
+        height: 210px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .moodboard-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 155px;
+    }
+
+    .mood-tall {
+        grid-row: span 2;
+    }
+
+    .mood-wide {
+        grid-column: span 2;
+    }
+}
+
+/* SMALL PHONES */
+
+@media (max-width: 430px) {
+    .hero {
+        min-height: 570px;
+    }
+
+    .hero-sticker {
+        font-size: 30px;
+    }
+
+    .interest-grid,
+    .favorite-grid,
+    .grateful-grid,
+    .music-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .member-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .member-photo {
+        height: 170px;
+    }
+
+    .moodboard-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 145px;
+    }
+
+    .mood-tall {
+        grid-row: span 2;
+    }
+
+    .mood-wide {
+        grid-column: span 2;
+    }
+
+    .grateful-card {
+        padding: 28px 20px;
+    }
+
+    .detail {
+        font-size: 11px;
+    }
+    .yuki-photo {
+    width: 230px;
+    height: 280px;
+    object-fit: cover;
+    border: 7px solid white;
+    border-radius: 30px;
+    box-shadow: var(--shadow);
+    display: block;
+    margin: 25px auto;
+}
+/* YUKI'S PROFILE PHOTO */
+.yuki-art.yuki-photo-card {
+    padding: 0;
+    overflow: hidden;
+    background: white;
+}
+
+.yuki-portrait {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+}
+}
